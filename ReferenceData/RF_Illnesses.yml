@@ -1,0 +1,84 @@
+# ----------------------------------------------------------
+# title:       Reference data — illnesses & chronic conditions
+# description: Prevalence of named conditions with biological constraints.
+#              OECD/WHO baseline ratios.
+# ----------------------------------------------------------
+title: "Reference data — illnesses"
+description: |
+  Source-of-truth distribution of illnesses and chronic conditions.
+  Ratios are OECD/WHO baselines. Constraints enforce biological
+  consistency (e.g. prostate conditions excluded for female-assigned-at-birth
+  with no reassignment; menopause excluded below age 35 and for males).
+
+entries:
+  - key: diabetes-type-2
+    title: "Type 2 diabetes"
+    ratio:
+      overall: 0.07
+      by-age-band:
+        "0-19":  0.001
+        "20-44": 0.03
+        "45-64": 0.12
+        "65+":   0.22
+    constraints: {}
+
+  - key: hypertension
+    title: "Hypertension"
+    ratio:
+      overall: 0.22
+      by-age-band:
+        "20-44": 0.08
+        "45-64": 0.35
+        "65+":   0.60
+    constraints: {}
+
+  - key: depression
+    title: "Depression"
+    ratio: { overall: 0.12 }
+    constraints: {}
+
+  - key: heart-disease
+    title: "Heart disease"
+    ratio:
+      overall: 0.06
+      by-age-band:
+        "20-44": 0.01
+        "45-64": 0.08
+        "65+":   0.20
+    constraints: {}
+
+  - key: cancer-active
+    title: "Cancer — active treatment"
+    ratio: { overall: 0.02 }
+    constraints: {}
+
+  - key: cancer-remission
+    title: "Cancer — in remission"
+    ratio: { overall: 0.04 }
+    constraints: {}
+
+  - key: prostate-condition
+    title: "Prostate condition"
+    ratio: { overall: 0.04 }
+    constraints:
+      excludes-when:
+        demographics.sex-at-birth: [female]
+        demographics.reassignment: [none, to-female]
+
+  - key: menopause
+    title: "Menopause"
+    ratio: { overall: 0.20 }
+    constraints:
+      excludes-when:
+        demographics.sex-at-birth: [male]
+      requires:
+        age: { at-least: 35 }
+
+  - key: pregnancy
+    title: "Pregnancy (point-in-time)"
+    ratio: { overall: 0.025 }
+    constraints:
+      excludes-when:
+        demographics.sex-at-birth: [male]
+      requires:
+        age: { at-least: 14, at-most: 50 }

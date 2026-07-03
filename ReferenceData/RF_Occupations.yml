@@ -1,0 +1,64 @@
+# ----------------------------------------------------------
+# title:       Reference data — occupations
+# description: Broad occupation categories with ratios, used by the
+#              Job profile generator.
+# ----------------------------------------------------------
+title: "Reference data — occupations"
+description: |
+  Broad occupation categories. Phase 3 expands each to sub-categories.
+
+entries:
+  - key: labourer
+    title: "Labourer / manual trades"
+    ratio: { overall: 0.12 }
+  - key: farmer
+    title: "Farmer / horticulture / fisheries"
+    ratio: { overall: 0.05 }
+  - key: trades
+    title: "Skilled trades (carpenter, plumber, electrician, mechanic)"
+    ratio: { overall: 0.10 }
+  - key: retail
+    title: "Retail / hospitality"
+    ratio: { overall: 0.12 }
+  - key: clerical
+    title: "Clerical / administrative"
+    ratio: { overall: 0.10 }
+  - key: healthcare
+    title: "Healthcare (nurse, doctor, aide, allied)"
+    ratio: { overall: 0.07 }
+  - key: education
+    title: "Education (teacher, support, leadership)"
+    ratio: { overall: 0.06 }
+  - key: engineering
+    title: "Engineering"
+    ratio: { overall: 0.03 }
+  - key: software
+    title: "Software / IT"
+    ratio: { overall: 0.04 }
+  - key: robotics-automation
+    title: "Robotics / automation"
+    ratio: { overall: 0.005 }
+  - key: public-service
+    title: "Public service / government"
+    ratio: { overall: 0.05 }
+  - key: arts-media
+    title: "Arts / media / creative"
+    ratio: { overall: 0.03 }
+  - key: management
+    title: "Management / business owner"
+    ratio: { overall: 0.05 }
+  - key: military
+    title: "Armed forces (active)"
+    ratio: { overall: 0.01 }
+  - key: student
+    title: "Student (full-time)"
+    ratio: { overall: 0.10 }
+  - key: home-caregiver
+    title: "Home caregiver (unpaid)"
+    ratio: { overall: 0.05 }
+  - key: unemployed-seeking
+    title: "Unemployed — seeking work"
+    ratio: { overall: 0.04 }
+  - key: retired
+    title: "Retired"
+    ratio: { overall: 0.10 }

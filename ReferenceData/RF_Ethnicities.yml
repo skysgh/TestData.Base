@@ -1,0 +1,64 @@
+# ----------------------------------------------------------
+# title:       Reference data — ethnicity distribution
+# description: Population ethnicity distribution. OECD/WHO baseline
+#              with NZ Stats overlay where the test scenario calls for
+#              local realism (whānau, iwi, Pasifika representation).
+# ----------------------------------------------------------
+title: "Reference data — ethnicities"
+description: |
+  Ethnicity ratios drive name-pool selection, cultural-coherence checks,
+  and downstream language/religion sampling. Ratios are illustrative at
+  bootstrap and tightened against published statistics in phase 3.
+
+entries:
+  - key: pakeha
+    title: "Pākehā / European"
+    ratio: { overall: 0.55 }
+    name-pool: anglo
+  - key: maori
+    title: "Māori"
+    ratio: { overall: 0.17 }
+    name-pool: maori
+    overlays: [iwi]
+  - key: pasifika
+    title: "Pasifika (Samoan, Tongan, Cook Islands, Niuean, Fijian, ...)"
+    ratio: { overall: 0.08 }
+    name-pool: pasifika
+    overlays: [pasifika-sub]
+  - key: asian-chinese
+    title: "Chinese"
+    ratio: { overall: 0.05 }
+    name-pool: chinese
+  - key: asian-indian
+    title: "Indian"
+    ratio: { overall: 0.04 }
+    name-pool: indian
+  - key: asian-other
+    title: "Other Asian"
+    ratio: { overall: 0.04 }
+    name-pool: asian-other
+  - key: melaa-arabic
+    title: "Middle Eastern — Arabic"
+    ratio: { overall: 0.015 }
+    name-pool: arabic
+  - key: melaa-persian
+    title: "Middle Eastern — Persian"
+    ratio: { overall: 0.010 }
+    name-pool: persian
+  - key: melaa-hebrew
+    title: "Middle Eastern — Hebrew"
+    ratio: { overall: 0.005 }
+    name-pool: hebrew
+  - key: latino
+    title: "Latin American"
+    ratio: { overall: 0.010 }
+    name-pool: latino
+  - key: african
+    title: "African (multiple)"
+    ratio: { overall: 0.010 }
+    name-pool: african
+    overlays: [african-tribe]
+  - key: mixed
+    title: "Mixed / multi-ethnic"
+    ratio: { overall: 0.061 }
+    name-pool: mixed

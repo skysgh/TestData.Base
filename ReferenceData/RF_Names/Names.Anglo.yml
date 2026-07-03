@@ -1,0 +1,24 @@
+# ----------------------------------------------------------
+# title:       Reference data — Anglo given/family names
+# description: Curated name pool. Synthetic only. Blocklist excludes
+#              charged historical figures.
+# ----------------------------------------------------------
+title: "Names — Anglo"
+description: |
+  Curated Anglo/European name pool. Ordinary historical names
+  (Winston, Margaret) are allowed; charged historical figures
+  are blocklisted.
+
+culture-key: anglo
+
+given-names:
+  feminine: [Margaret, Susan, Elizabeth, Catherine, Olivia, Charlotte, Emma, Sophie]
+  masculine: [Winston, Edward, Henry, James, Oliver, Thomas, William, Lachlan]
+  neutral:   [Robin, Morgan, Quinn, Riley, Sam]
+
+family-names: [Clearwater, Stoneham, Whitfield, Ashby, Carrington, Pemberton, Holloway, Trent]
+
+exclusions:
+  # Charged historical figures — never sampled.
+  - "Adolf"
+  - "Stalin"

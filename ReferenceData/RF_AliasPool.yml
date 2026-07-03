@@ -1,0 +1,49 @@
+# ----------------------------------------------------------
+# title:       Alias triplet pool — curated, vetted
+# description: Human-memorable slugs of the form {adj}-{noun}-{noun}
+#              used as stable Person aliases. The same Alias deterministically
+#              produces the same GUID via CatalogDefinitionIdFactory.
+# ----------------------------------------------------------
+title: "Alias triplet pool"
+description: |
+  Curated word triplets used as human-memorable Person aliases.
+  Reviewed for offence, cultural sensitivity, and unique pronouncability.
+  Combinations marked under `exclusions` are never sampled.
+
+pattern: "{adj}-{noun}-{noun}"
+
+adjectives:
+  - bright
+  - calm
+  - cat
+  - clear
+  - kind
+  - lark
+  - moss
+  - quiet
+  - slow
+  - swift
+  - warm
+
+nouns:
+  - bay
+  - cliff
+  - cove
+  - fern
+  - harbour
+  - kete       # Māori: woven basket
+  - koru       # Māori: spiral motif
+  - loft
+  - meadow
+  - oak
+  - pine
+  - river
+  - roof
+  - stone
+  - stream
+  - hat
+
+exclusions: []
+
+# This pool is intentionally small at bootstrap. Phase 3 expands it to
+# yield >100,000 collision-free combinations after offence filtering.

@@ -1,0 +1,6 @@
+place:
+  slug: nz-waikato
+  kind-key: region
+  title: Waikato
+  parent-ref: null
+  notes: Anchor region used by example establishments.

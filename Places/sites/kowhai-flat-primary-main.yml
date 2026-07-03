@@ -1,0 +1,10 @@
+place:
+  slug: kowhai-flat-primary-main
+  kind-key: site
+  title: Kōwhai Flat Primary — main site
+  parent-ref: kowhai-flat
+  occupied-by-establishment-slug: kowhai-flat-primary
+  notes: |
+    Single-site anchor establishment. Buildings/floors/rooms will be added
+    when location-aware UI surfaces need them. Demonstrates the
+    Establishment ←→ Site decoupling: identity here is the site, not the school.

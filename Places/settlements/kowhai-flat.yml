@@ -1,0 +1,7 @@
+place:
+  slug: kowhai-flat
+  kind-key: settlement
+  title: Kōwhai Flat
+  parent-ref: nz-waikato
+  locality: rural
+  notes: Synthetic rural settlement anchoring the example primary school.

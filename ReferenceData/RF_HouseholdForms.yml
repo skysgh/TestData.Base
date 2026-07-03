@@ -1,0 +1,45 @@
+# ----------------------------------------------------------
+# title:       Reference data — household forms
+# description: Composition forms used for relationship-group generation.
+# ----------------------------------------------------------
+title: "Reference data — household forms"
+description: |
+  Household composition categories used by the relationship-group generator.
+
+entries:
+  - key: nuclear-two-parent
+    title: "Nuclear two-parent family"
+    ratio: { overall: 0.40 }
+  - key: solo-parent
+    title: "Solo parent"
+    ratio: { overall: 0.12 }
+  - key: blended-remarriage
+    title: "Blended / remarriage family"
+    ratio: { overall: 0.08 }
+  - key: defacto-couple-no-children
+    title: "De-facto couple, no children"
+    ratio: { overall: 0.08 }
+  - key: married-couple-no-children
+    title: "Married couple, no children"
+    ratio: { overall: 0.07 }
+  - key: grandparent-led
+    title: "Grandparent-led household"
+    ratio: { overall: 0.03 }
+  - key: whanau-multi-generation
+    title: "Whānau / multi-generation extended"
+    ratio: { overall: 0.05 }
+  - key: adoptive-family
+    title: "Adoptive family"
+    ratio: { overall: 0.02 }
+  - key: foster-family
+    title: "Foster family"
+    ratio: { overall: 0.01 }
+  - key: teen-parent
+    title: "Teen parent"
+    ratio: { overall: 0.01 }
+  - key: solo-adult
+    title: "Solo adult"
+    ratio: { overall: 0.08 }
+  - key: flatmates
+    title: "Flatmates / household-share"
+    ratio: { overall: 0.05 }

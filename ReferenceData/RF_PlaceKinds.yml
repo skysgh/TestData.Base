@@ -1,0 +1,38 @@
+# Place taxonomy. A Place is a node in the physical-world hierarchy.
+# A Site is the unit an Establishment occupies; sites contain buildings,
+# floors, and rooms. An Establishment may occupy 1..n Sites.
+reference: PlaceKinds
+notes: |
+  Keep the hierarchy strict: region > district > settlement > site > building > floor > room.
+  Not every Place needs every level; depth-1 (just site) is sufficient for
+  most personas. Depth-4 is reserved for anchor establishments that drive
+  location-aware UI surfaces.
+entries:
+  - key: region
+    title: Region
+    parent: null
+    is-administrative: true
+  - key: district
+    title: District / territorial authority
+    parent: region
+    is-administrative: true
+  - key: settlement
+    title: Settlement (town / suburb / rural locality)
+    parent: district
+    is-administrative: false
+  - key: site
+    title: Site (campus / branch / depot)
+    parent: settlement
+    is-physical: true
+  - key: building
+    title: Building
+    parent: site
+    is-physical: true
+  - key: floor
+    title: Floor
+    parent: building
+    is-physical: true
+  - key: room
+    title: Room / space
+    parent: floor
+    is-physical: true

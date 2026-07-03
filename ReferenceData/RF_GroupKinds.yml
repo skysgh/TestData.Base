@@ -1,0 +1,51 @@
+# Group kinds: a Group is a named, purposeful collection of personas.
+# Lives in TestData.Base because the concept is universal (households, teams,
+# governance bodies, classes, cohorts). Education-specific *instances* of
+# groups still live in TestData.Paideia, but they reference this taxonomy.
+reference: GroupKinds
+entries:
+  - key: household
+    title: Household (lives-together unit)
+    scope: base
+    member-role-keys: [head, partner, dependent, lodger]
+  - key: family
+    title: Family / whānau (kin, may span households)
+    scope: base
+    member-role-keys: [parent, child, sibling, grandparent, aunt-uncle, cousin, partner]
+  - key: friend-group
+    title: Friend group
+    scope: base
+    member-role-keys: [member]
+  - key: workplace-team
+    title: Workplace team
+    scope: base
+    member-role-keys: [lead, member]
+  - key: governing-body
+    title: Governing body / board
+    scope: base
+    member-role-keys: [chair, deputy-chair, member, secretary, treasurer]
+  - key: class
+    title: Class / homeroom / form
+    scope: education
+    member-role-keys: [classroom-teacher, co-teacher, student]
+  - key: cohort
+    title: Cohort (year-of-entry / year-of-graduation)
+    scope: education
+    member-role-keys: [student]
+  - key: staff-team
+    title: Staff team / department
+    scope: education
+    member-role-keys: [lead, member]
+  - key: whanau-group
+    title: Whānau group / rōpū / house
+    scope: education
+    member-role-keys: [lead-teacher, member]
+    culture-emphasis: [maori]
+  - key: learning-support-group
+    title: Learning-support / intervention group
+    scope: education
+    member-role-keys: [lead-teacher, support-teacher, student]
+  - key: sports-team
+    title: Sports / extra-curricular team
+    scope: education
+    member-role-keys: [coach, manager, captain, member]

@@ -1,0 +1,20 @@
+# ----------------------------------------------------------
+# title:       Reference data — Pasifika given/family names
+# description: Curated pool. Phase 3 partitions by sub-culture
+#              (Samoan, Tongan, Cook Islands, Niuean, Fijian).
+# ----------------------------------------------------------
+title: "Names — Pasifika"
+description: |
+  Pan-Pasifika starter pool. Phase 3 splits into sub-culture
+  files (Names.Samoan.yml, Names.Tongan.yml, ...).
+
+culture-key: pasifika
+
+given-names:
+  feminine: [Sina, Lupe, Mele, Salote, Tupou, Litia, Fiapule, Manaia]
+  masculine: [Sione, Tevita, Filipo, Manu, Tane, Iosefa, Vili, Tau]
+  neutral:   [Manaia, Tau, Lani]
+
+family-names: [Faleolo, Tupou, Liufau, Fonoti, Vaka, Tunoa, Tuilagi, Sauni]
+
+exclusions: []

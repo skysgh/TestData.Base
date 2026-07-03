@@ -1,0 +1,20 @@
+# ----------------------------------------------------------
+# title:       Reference data — Māori given names
+# description: Curated name pool. Synthetic combinations only. Tapu
+#              or culturally-reserved names are excluded.
+# ----------------------------------------------------------
+title: "Names — Māori"
+description: |
+  Curated Māori name pool partitioned for gendered usage.
+  Phase 3 expands and overlays iwi-specific name preferences.
+
+culture-key: maori
+
+given-names:
+  feminine: [Hinemoa, Aroha, Mereana, Wikitoria, Awhina, Maia, Manaia, Kahurangi]
+  masculine: [Tama, Manaia, Rawiri, Wiremu, Hemi, Rangi, Tane, Anaru]
+  neutral:   [Manaia, Kahu, Awa]
+
+family-names: [Te Aho, Te Rangi, Ngata, Ratana, Rangihau, Hetaraka, Wirihana, Karaka]
+
+exclusions: []

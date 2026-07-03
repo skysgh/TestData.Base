@@ -1,0 +1,53 @@
+# ----------------------------------------------------------
+# title:       Reference data — social-assistance needs
+# description: Need categories. A Persona may have a need without
+#              receiving a corresponding benefit; that gap is what
+#              surfaces "many with need, only some receiving help".
+# ----------------------------------------------------------
+title: "Reference data — social-assistance needs"
+description: |
+  Needs vs benefits-received is intentionally not 1:1. The generator
+  samples needs from these ratios and then samples benefits-received
+  conditional on the need being present, at a lower coverage ratio.
+
+entries:
+  - key: low-income-support
+    title: "Low-income support"
+    ratio: { overall: 0.18 }
+    coverage: 0.55
+  - key: housing-assistance
+    title: "Housing assistance"
+    ratio: { overall: 0.10 }
+    coverage: 0.45
+  - key: caregiver-support
+    title: "Caregiver support"
+    ratio: { overall: 0.06 }
+    coverage: 0.35
+  - key: disability-support
+    title: "Disability support"
+    ratio: { overall: 0.07 }
+    coverage: 0.50
+  - key: learning-needs-support
+    title: "Learning-needs support (child)"
+    ratio: { overall: 0.06 }
+    coverage: 0.40
+  - key: solo-parent-support
+    title: "Solo-parent support"
+    ratio: { overall: 0.05 }
+    coverage: 0.60
+  - key: teen-parent-support
+    title: "Teen-parent support"
+    ratio: { overall: 0.008 }
+    coverage: 0.55
+  - key: grandparent-caregiver-support
+    title: "Grandparent-as-caregiver support"
+    ratio: { overall: 0.012 }
+    coverage: 0.50
+  - key: refugee-resettlement-support
+    title: "Refugee resettlement support"
+    ratio: { overall: 0.003 }
+    coverage: 0.80
+  - key: emergency-food-support
+    title: "Emergency food support"
+    ratio: { overall: 0.04 }
+    coverage: 0.65

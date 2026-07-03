@@ -1,0 +1,19 @@
+group:
+  slug: kowhai-flat-primary-bot
+  kind-key: governing-body
+  title: Kōwhai Flat Primary — Board
+  establishment-slug: kowhai-flat-primary
+  from: 2024-06-01
+  to: null
+  members:
+    # Placeholder persona refs; replaced once anchor personas land.
+    - persona-ref: example-persona-five.P1
+      role-key: chair
+      from: 2024-06-01
+    - persona-ref: example-persona-one.P1
+      role-key: member
+      from: 2024-06-01
+      note: Principal sits ex-officio.
+    - persona-ref: example-persona-six.P1
+      role-key: member
+      from: 2024-06-01

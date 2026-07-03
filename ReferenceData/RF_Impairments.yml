@@ -1,0 +1,55 @@
+# ----------------------------------------------------------
+# title:       Reference data — physical & cognitive impairments
+# description: Prevalence and severity bands for impairments that
+#              affect accessibility-routing and assistive-aid tests.
+# ----------------------------------------------------------
+title: "Reference data — impairments"
+description: |
+  Impairment categories with severity bands and assistive-aid options.
+  Used by accessibility tests, large-print routing, and mobility-aid logic.
+
+entries:
+  - key: visual
+    title: "Visual impairment"
+    ratio:
+      by-severity:
+        mild: 0.20
+        moderate: 0.05
+        severe: 0.01
+    aids: [glasses, large-print, screen-reader, cane, guide-dog]
+
+  - key: hearing
+    title: "Hearing impairment"
+    ratio:
+      by-severity:
+        mild: 0.08
+        moderate: 0.03
+        severe: 0.005
+    aids: [hearing-aid, cochlear-implant, sign-language]
+
+  - key: mobility
+    title: "Mobility impairment"
+    ratio:
+      by-severity:
+        mild: 0.08
+        moderate: 0.03
+        severe: 0.01
+    aids: [cane, crutches, walker, wheelchair, powered-wheelchair]
+
+  - key: cognitive
+    title: "Cognitive / learning"
+    ratio:
+      by-severity:
+        mild: 0.10
+        moderate: 0.03
+        severe: 0.005
+    aids: [extra-time, simplified-language, learning-support]
+
+  - key: speech
+    title: "Speech / communication"
+    ratio:
+      by-severity:
+        mild: 0.02
+        moderate: 0.01
+        severe: 0.003
+    aids: [aac-device, speech-therapy]
